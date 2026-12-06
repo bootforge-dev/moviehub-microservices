@@ -1,3 +1,18 @@
 spring:
   application:
     name: user-service
+  datasource:
+    url: jdbc:mysql://localhost:3306/moviehub
+    username: root
+    password: mysql
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    database: mysql
+    database-platform: org.hibernate.dialect.MySQLDialect
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+
